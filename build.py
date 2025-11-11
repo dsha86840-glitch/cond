@@ -1,0 +1,7 @@
+num1=int(input("enter first nummber"))
+num2=int(input("enter second number"))
+num3=int(input("enter third number"))
+largest=max(num1,num2,num3)
+smallest=min(num1,num2,num3)
+print("largest number is:",largest)
+print("smallest number is:",smallest)
